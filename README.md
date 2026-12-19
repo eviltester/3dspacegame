@@ -5,6 +5,14 @@ A browser local-only 3D vector arcade shooter. Built with TypeScript, Vite and T
 Design: Alan Richardson
 Programming: Codex
 
+## Gameplay
+
+| Tempestuous Tunnels | Smuggler Run |
+| :---: | :---: |
+| [![Firing down the lanes of an oval tunnel as enemies approach the edge](docs/screenshots/tempestuous-tunnels.png)](docs/screenshots/tempestuous-tunnels.png) | [![Dodging multicoloured asteroids with a pirate closing in](docs/screenshots/smuggler-run.png)](docs/screenshots/smuggler-run.png) |
+| **Defensive Position** | **Attack Challenge** |
+| [![Defending the platform against a formation of diving aliens](docs/screenshots/defensive-position.png)](docs/screenshots/defensive-position.png) | [![Banking past a carrier and firing a three-way spread at its outer weapons](docs/screenshots/attack-challenge.png)](docs/screenshots/attack-challenge.png) |
+
 ## Play
 
 Run `npm install`, then `npm run dev`, and open the local address printed by Vite.
